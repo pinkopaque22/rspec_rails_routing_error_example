@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 
 ## This causes one of the tests to fail
-gem 'rails', '3.2.11'
+gem 'rails', '8.0.3'
 gem 'journey', '1.0.4'
 
 ## This causes the tests to both pass
